@@ -14,5 +14,6 @@
 Управление интерфейсом осуществляется с помощью мыши.
 Нажимая ЛКМ на числа либо клавишу действия, на экране выведется соответствующая информация, после нажатия кнопки "=" (равно), программа преступит к выполнению заданных ей команд и выведет результат на экран.
 ## 4. Интерфейс приложения.
+![](https://1.downloader.disk.yandex.ru/preview/1ffefbb96f56e97a5a9efa547d5ba4dd21b2b3ac324b39f9374637633b2539a6/inf/O0l9IPtcGWiwXGYB0gEZRdqnVbK_K1Ccu01B7nY5cUUlIBwPU36Srycf8UG27Ms9hXSVzDgPvMYwZZg3XKEdNA%3D%3D?uid=81583600&filename=%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&size=1903x920)
  
 
